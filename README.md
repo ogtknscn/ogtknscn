@@ -1,49 +1,39 @@
-<div align="center">
-  <img src="./assets/generated/galaxy-header.svg" width="850" alt="Galaxy Header"/>
-</div>
+<p align="center">
+  <img src="./assets/profile/cover.svg" width="850" alt="Sezai Can Öğütken. Multiclass: I work on almost every part of the product. A small knight jumps through six crafts, design, UI, art, feel, code and systems, and his weapon becomes the tool of each one. Then he lands on a PLAY button, and one tap runs through every layer of the product."/>
+</p>
 
-<br/>
-
-<div align="center">
-  <img src="./assets/generated/stats-card.svg" width="850" alt="Mission Telemetry"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="./assets/generated/tech-stack.svg" width="850" alt="Tech Stack"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="./assets/generated/projects-constellation.svg" width="850" alt="Featured Projects"/>
-</div>
-
-<br/>
+I am a computer engineer who started with game mechanics and 3D assets. Today I build games and the systems behind them.
 
 <details>
-<summary><strong>More about me</strong></summary>
-
-<br/>
-
-Product Manager with a Computer Engineering background, started out
-designing game mechanics and building 3D assets before moving into
-leading cross-functional teams and end-to-end product lifecycles.
-Now building internal AI tooling grounded in the team's own design
-and code decisions, with every output passing a quality gate before
-it's trusted. Researching game dev data analytics, retention metrics,
-and modern Agile practices along the way.
+<summary><b>Design</b></summary>
+<p>Rules, levels, difficulty and economy. New ideas start as small browser toys.</p>
+</details>
+<details>
+<summary><b>UI</b></summary>
+<p>Menus, pop-ups and in-game screens, from the first box plan to the finished parts.</p>
+</details>
+<details>
+<summary><b>Art</b></summary>
+<p>One art language for all our games, and the briefs and checks that keep it.</p>
+</details>
+<details>
+<summary><b>Feel</b></summary>
+<p>Squash, timing and effects: what the hand notices after a tap.</p>
+</details>
+<details>
+<summary><b>Code</b></summary>
+<p>C# in Unity, JavaScript in the browser, Python for the tools.</p>
+</details>
+<details>
+<summary><b>Systems</b></summary>
+<p>AI agents, a searchable knowledge base, tests, releases and player data. Open source: <a href="https://github.com/ogtknscn/rag-eval-kit">rag-eval-kit</a> and <a href="https://github.com/ogtknscn/agentmesh">agentmesh</a>.</p>
 </details>
 
 <br/>
 
-<div align="center">
-  <a href="mailto:cansogutken@gmail.com">
-    <img src="https://img.shields.io/badge/-Email-080c14?style=for-the-badge&logo=gmail&logoColor=00d4ff" alt="Email"/>
-  </a>
-</div>
-
-<br/>
-
-<p align="center"><sub>Generated with <a href="https://github.com/vinimlo/galaxy-profile">galaxy-profile</a>.</sub></p>
+<p align="center">
+  <a href="https://github.com/ogtknscn/rag-eval-kit"><img src="./assets/profile/button-rag-eval-kit.svg" width="150" alt="rag-eval-kit"/></a>
+  <a href="https://github.com/ogtknscn/agentmesh"><img src="./assets/profile/button-agentmesh.svg" width="150" alt="agentmesh"/></a>
+  <a href="https://www.linkedin.com/in/sezaicanogutken/"><img src="./assets/profile/button-linkedin.svg" width="150" alt="LinkedIn"/></a>
+  <a href="mailto:cansogutken@gmail.com"><img src="./assets/profile/button-email.svg" width="150" alt="Email"/></a>
+</p>
